@@ -1,14 +1,16 @@
 {
   "expo": {
     "name": "Vala",
-    "slug": "Vala",
+    "slug": "vala",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/brand/vala-app-icon.png",
     "scheme": "vala",
-    "userInterfaceStyle": "automatic",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F4F0E8",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/brand/vala-app-icon.png",
+      "supportsTablet": false
     },
     "android": {
       "adaptiveIcon": {
@@ -21,16 +23,16 @@
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/brand/vala-app-icon.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "backgroundColor": "#F4F0E8",
+          "image": "./assets/brand/vala-app-icon.png",
+          "imageWidth": 112
         }
       ]
     ],
