@@ -68,7 +68,7 @@ export function LoadingScreen() {
   }, [progress]);
 
   function handleContinue() {
-    replace('/home');
+    replace('/onboarding/score');
   }
 
   return (
