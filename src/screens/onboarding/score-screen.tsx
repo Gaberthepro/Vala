@@ -13,7 +13,7 @@ export function ScoreScreen() {
   const compact = height < 760;
 
   function handleExplore() {
-    replace('/protocol');
+    replace('/data');
   }
 
   return (
@@ -35,7 +35,7 @@ export function ScoreScreen() {
           <View style={[styles.scoreArc, compact && styles.scoreArcCompact]} />
           <Text style={[styles.score, compact && styles.scoreCompact]}>86</Text>
           <Text style={[styles.scoreLabel, compact && styles.scoreLabelCompact]}>
-            direction score
+            Energy optimization score
           </Text>
           <Text style={[styles.scoreCaption, compact && styles.scoreCaptionCompact]}>
             out of 100
